@@ -802,3 +802,48 @@
     font-size: 12px;
     margin-top: 10px
 }
+
+/* 404 Monitor: constrain long request paths, referrers and user agents. */
+.m2labs-bl-404-panel {
+    min-width: 0;
+}
+
+.m2labs-bl-404-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+}
+
+.m2labs-bl-404-table {
+    width: 100%;
+    min-width: 680px;
+    table-layout: fixed;
+    box-sizing: border-box;
+}
+
+.m2labs-bl-404-table th,
+.m2labs-bl-404-table td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+    padding: 10px 8px;
+}
+
+.m2labs-bl-404-table code,
+.m2labs-bl-404-table a,
+.m2labs-bl-404-table small {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.m2labs-bl-404-url { width: 28%; }
+.m2labs-bl-404-hits { width: 8%; }
+.m2labs-bl-404-referrer { width: 23%; }
+.m2labs-bl-404-agent { width: 23%; }
+.m2labs-bl-404-dates { width: 18%; }
+
+.m2labs-bl-404-table td:last-child small {
+    font-variant-numeric: tabular-nums;
+}

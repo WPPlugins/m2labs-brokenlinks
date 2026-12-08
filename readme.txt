@@ -4,7 +4,7 @@ Tags: broken links, redirects, 404, internal links, multisite
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.4.2
+Stable tag: 1.4.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,7 +98,18 @@ The supported import creates disabled copies for review. It does not edit the le
 
 The original, human-readable JavaScript and CSS source files are included in this plugin at assets/admin.js and assets/admin.css. These files are loaded directly by WordPress. No compilation, bundling, minification or build tools are required to run or modify them. JavaScript uses the jQuery library supplied by WordPress.
 
+== Screenshots ==
+
+1. Broken Links dashboard with scan statistics, status filters and export options.
+2. Redirect Manager for creating and managing URL redirects.
+3. 404 Monitor with request statistics, referrers and user agents.
+4. Redirect and 404 settings with automatic redirection and email notifications.
+
 == Changelog ==
+
+= 1.4.3 =
+* Fixed 404 Monitor table overflow with responsive column widths and local horizontal scrolling on narrow screens.
+* Improved wrapping of long URLs, referrers and user agents; added full user agent tooltip and an empty-state message.
 
 = 1.4.2 =
 * Fixed site switching calls on single-site WordPress in the scanner, redirects and legacy migration screens.
